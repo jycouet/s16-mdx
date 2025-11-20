@@ -1,7 +1,7 @@
 import { mdsvex } from "mdsvex";
 import adapter from "@sveltejs/adapter-auto";
 import { vitePreprocess } from "@sveltejs/vite-plugin-svelte";
-import { mdsvexOptions } from "./src/lib/MdsvexOptions";
+import { mdsvexOptions } from "./src/lib/MdsvexOptions.js";
 
 /** @type {import('@sveltejs/kit').Config} */
 const config = {

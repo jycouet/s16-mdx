@@ -1,4 +1,4 @@
-import { escapeSvelte, type MdsvexOptions } from "mdsvex";
+import { escapeSvelte } from "mdsvex";
 import { createHighlighter } from "shiki";
 
 const theme = "github-dark";
@@ -7,7 +7,8 @@ const highlighter = await createHighlighter({
   langs: ["javascript", "typescript"],
 });
 
-export const mdsvexOptions: MdsvexOptions = {
+/** @type {import('mdsvex').MdsvexOptions} */
+export const mdsvexOptions = {
   extensions: [".md"],
   highlight: {
     highlighter: async (code, lang) => {
